@@ -1,0 +1,19 @@
+# Build scripts
+build_ppt.py
+build_ppt_v2.py
+build_ppt_final.py
+build_total.py
+gen_drawio.py
+generate_drawio.py
+generate_xmind.py
+update_phase5.py
+zip_xmind.py
+
+# Temp files
+_docx_text.txt
+_docx_full.txt
+~$*.pptx
+
+# Python cache
+__pycache__/
+*.pyc
